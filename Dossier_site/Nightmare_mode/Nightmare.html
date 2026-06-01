@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+    <html>
+        <head>
+            <meta charset="utf-8"/>
+            <title>Nightmare</title>
+            <style>
+                div{
+                    width:200px;
+                    border:1px solid red
+                }
+
+                .red{
+                    color:red
+                }
+
+                .white{
+                    color: white;
+                    text-shadow: 2px 2px 4px black;
+                }
+            </style>
+            <style>
+                p{
+                    background-color: black;
+                }
+
+                h1{
+                    text-align: center;
+                    font-size: 48px;
+                }
+
+                h2{
+                    text-align: center;
+                    font-size: 48px;
+                }
+
+                .nborder{
+                    border: 1px solid red;
+                    color: red;
+                }
+
+                img{
+                    width: 200px;
+                }
+
+                table{
+                    border: 1px solid red;
+                    width: 1255px;
+                
+                }
+                
+                td{
+                    border: 1px solid red;
+                    width: 500px;
+                    text-align: center;
+                }
+
+                a{
+                    text-decoration: none;
+                    color: red;
+                    font-weight: bold;
+                }
+
+                a:visited {
+                    color: red;
+                }
+
+                a:hover {
+                    color: red;
+                    border-bottom: 1px solid red;
+                }
+
+                a:active {
+                    color: red;
+                }
+
+                .enemy{
+                    text-align: center;
+                    width: 122.5px;
+                }
+                
+                .enemy2{
+                    text-align: center;
+                    width: 90px;
+                }
+
+                .enemy3{
+                    text-align: center;
+                    width: 80px;
+                }
+
+                .icon{
+                    width: 13px;
+                }
+            </style>
+        </head>
+        <body>
+                <h1 class="nborder",>Nightmare</h1>
+            <style>
+                body{
+                    background-color: black;
+                    background-image:url("https://static.wikia.nocookie.net/tdx/images/f/f6/SupremacyPrime.png");
+                    background-repeat: no-repeat;
+                    background-size: cover;
+                }
+            </style>
+            <table>
+                <tr>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/a/a1/Walker.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/3/35/Haste.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/c/cb/Lurch1.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/f/f8/Buzzard.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/b/b8/Jumper.png"></td>
+                <tr>
+                    <td class="white">Walker</td>
+                    <td class="white">Haste</td>
+                    <td class="white">Lurch 1 <img class="icon" src="https://static.wikia.nocookie.net/tdx/images/7/72/Stealthdetection.png"></td>
+                    <td class="white">Buzzard <img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/67/AirTargeting.png"></td>
+                    <td class="white">Jumper</td>
+                </tr>
+                <tr>
+                    <td class="white">85<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 100<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">90<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 150<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">325<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 425<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">130<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"></td>
+                    <td class="white">560<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 150<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                </tr>
+                    <td class="white">N/A</td>
+                    <td class="white">N/A</td>
+                    <td class="white">20%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/0/06/Armor.png"> 85%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/d/dd/Explosion_Immunity.png"> 20%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/3/30/Gold_Resistance.png"></td>
+                    <td class="white">N/A</td>
+                    <td class="white">20%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/7/7e/Fire_Immunity.png">+<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/69/Freeze_immunity.png"></td>
+                <tr>
+                    <td class="white">Wave 1</td>
+                    <td class="white">Wave 1</td>
+                    <td class="white">Wave 3</td>
+                    <td class="white">Wave 4</td>
+                    <td class="white">Wave 5</td>
+                </tr>
+                <tr>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/a/a0/Heavy_Titan.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/a/af/Lurch_2.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/b/be/Chariot.png"></td>
+                    <td><img class="enemy" src="https://static.wikia.nocookie.net/tdx/images/8/85/Chariot_Turret.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/5/5c/Super_Heavy_Titan.png"></td>
+                </tr>
+                <tr>
+                    <td class="white">Heavy Titan</td>
+                    <td class="white">Lurch 2 <img class="icon" src="https://static.wikia.nocookie.net/tdx/images/7/72/Stealthdetection.png"></td>
+                    <td class="white">Chariot</td>
+                    <td class="white">Chariot Turret <img class="icon" src="https://static.wikia.nocookie.net/tdx/images/a/a8/No_cash.png"></td>
+                    <td class="white">Super Heavy Titan</td>
+                </tr>
+                <tr>
+                    <td class="white">1,725<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"></td>
+                    <td class="white">375<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 475<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">2,200<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 1,200<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">250<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 500<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">6,875<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"></td>
+                </tr>
+                    <td class="white">50%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/0/06/Armor.png"> 20%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png"> 30%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cd/MeleeResistance.png"></td>
+                    <td class="white">20%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/d/dd/Explosion_Immunity.png">+<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/3/30/Gold_Resistance.png"> 95%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png"></td>
+                    <td class="white">N/A</td>
+                    <td class="white">N/A</td>
+                    <td class="white">50%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/0/06/Armor.png"> 20%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png">+<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/3/30/Gold_Resistance.png"> 35%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cd/MeleeResistance.png"></td>
+                <tr>
+                    <td class="white">Wave 5</td>
+                    <td class="white">Wave 5</td>
+                    <td class="white">Wave 7</td>
+                    <td class="white">From Chariot</td>
+                    <td class="white">Wave 8</td>
+                </tr>
+                <tr>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/8/8f/Pilot.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/d/d0/Revived_Smasher.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/9/9c/Lurch3.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/8/81/Thumper.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/e/e8/Rusher.png"></td>
+                </tr>
+                <tr>
+                    <td class="white">Pilot <img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/67/AirTargeting.png"></td>
+                    <td class="white">Revived Smasher</td>
+                    <td class="white">Lurch 3</td>
+                    <td class="white">Thumper</td>
+                    <td class="white">Rusher <img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/67/AirTargeting.png"></td>
+                </tr>
+                <tr>
+                    <td class="white">1,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 250<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">11,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"></td>
+                    <td class="white">1,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 1,250<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">3,500<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 4,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">3,500<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"></td>
+                </tr>
+                    <td class="white">N/A</td>
+                    <td class="white">50%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cd/MeleeResistance.png"></td>
+                    <td class="white">N/A</td>
+                    <td class="white">60%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png"> 25%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/3/30/Gold_Resistance.png"> 75%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/1/1b/CollisionImmunity.png"></td>
+                    <td class="white">30%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/3/30/Gold_Resistance.png"></td>
+                <tr>
+                    <td class="white">Wave 8</td>
+                    <td class="white">Wave 9</td>
+                    <td class="white">Wave 10</td>
+                    <td class="white">Wave 13</td>
+                    <td class="white">Wave 15</td>
+                </tr>
+                <tr>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/3/3d/Breacher.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/c/c9/AvatarReal2.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/2/20/Phoebus.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/6/6c/Zombie_Drop_Pod.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/3/3c/Zeus.png"></td>
+                </tr>
+                <tr>
+                    <td class="white">Breacher</td>
+                    <td class="white">Avatar</td>
+                    <td class="white">Phoebus (Miniboss)</td>
+                    <td class="white">Zombie Drop Pod</td>
+                    <td class="white">Zeus (Miniboss) <img class="icon" src="https://static.wikia.nocookie.net/tdx/images/7/7c/StunImmunityV2.png"></td>
+                </tr>
+                <tr>
+                    <td class="white">6,500<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 3,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">42,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 5,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">85,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 52,500<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">10<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"></td>
+                    <td class="white">75,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 42,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                </tr>
+                    <td class="white">50%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png">+<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/3/30/Gold_Resistance.png"></td>
+                    <td class="white">50%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/7/7e/Fire_Immunity.png"> 100%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/69/Freeze_immunity.png"> 30%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/1/1b/CollisionImmunity.png"></td>
+                    <td class="white">100%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/7/7e/Fire_Immunity.png">+<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/69/Freeze_immunity.png"> 85%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/1/1b/CollisionImmunity.png"></td>
+                    <td class="white">N/A</td>
+                    <td class="white">35%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/d/dd/Explosion_Immunity.png"> 25%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png">+<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/3/30/Gold_Resistance.png"> 75%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/1/1b/CollisionImmunity.png"></td>
+                <tr>
+                    <td class="white">Wave 16</td>
+                    <td class="white">Wave 17</td>
+                    <td class="white">Wave 20</td>
+                    <td class="white">Wave 20</td>
+                    <td class="white">Wave 20</td>
+                </tr>
+                <tr>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/a/ae/Eradicator_MKI.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/7/7b/X-Nader.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/2/26/Avatar-M2.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/4/48/Maniacs.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/5/53/X-Tank.png"></td>
+                </tr>
+                <tr>
+                    <td class="white">Eradicator (BOSS)</td>
+                    <td class="white">X-Nader <img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/67/AirTargeting.png"></td>
+                    <td class="white">Avatar-M</td>
+                    <td class="white">Maniac</td>
+                    <td class="white">X-Tank</td>
+                </tr>
+                <tr>
+                    <td class="white">140,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 21,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">4,500<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 7,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">42,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 12,500<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">15,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 3,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">50,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 125,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                </tr>
+                    <td class="white">30%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/1/1b/CollisionImmunity.png"></td>
+                    <td class="white">N/A</td>
+                    <td class="white">95%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/7/7e/Fire_Immunity.png"> 100%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/69/Freeze_immunity.png"> 30%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/1/1b/CollisionImmunity.png"></td>
+                    <td class="white">65%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/0/06/Armor.png"> 25%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/7/7e/Fire_Immunity.png"> 90%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/d/dd/Explosion_Immunity.png"></td>
+                    <td class="white">50%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/0/06/Armor.png"> 65%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/d/dd/Explosion_Immunity.png"></td>
+                <tr>
+                    <td class="white">Wave 20</td>
+                    <td class="white">Wave 20</td>
+                    <td class="white">Wave 20</td>
+                    <td class="white">Wave 22</td>
+                    <td class="white">Wave 23</td>
+                </tr>
+                <tr>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/f/fe/Speed_Deployer.png"></td>
+                    <td><img class="enemy"  src="https://static.wikia.nocookie.net/tdx/images/4/4c/Speed_Pad.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/d/d3/Purgatory.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/1/17/Grumble.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/8/8b/Anti-Golem.png"></td>
+                </tr>
+                <tr>
+                    <td class="white">Speed Deployer</td>
+                    <td class="white">Speed Pad</td>
+                    <td class="white">Purgatory (sees <img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/67/AirTargeting.png">)</td>
+                    <td class="white">Grumble</td>
+                    <td class="white">Anti Golem <img class="icon" src="https://static.wikia.nocookie.net/tdx/images/7/7c/StunImmunityV2.png"></td>
+                </tr>
+                <tr>
+                    <td class="white">1,200<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 4,200<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">N/A</td>
+                    <td class="white">12,500<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 5,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">100,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"></td>
+                    <td class="white">125,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 50,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                </tr>
+                    <td class="white">N/A</td>
+                    <td class="white">N/A</td>
+                    <td class="white">50%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/7/7e/Fire_Immunity.png"> 40%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/d/dd/Explosion_Immunity.png"></td>
+                    <td class="white">N/A</td>
+                    <td class="white">25%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/0/06/Armor.png"> 20%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/d/dd/Explosion_Immunity.png"> 50%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png">+<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/3/30/Gold_Resistance.png"></td>
+                </tr>
+                <tr>
+                    <td class="white">Wave 24</td>
+                    <td class="white">From Speed Deployer</td>
+                    <td class="white">Wave 24</td>
+                    <td class="white">Wave 24</td>
+                    <td class="white">Wave 24</td>
+                </tr>
+                <tr>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/b/b8/Titan_Charger.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/a/ae/Aerial_Juggernaut.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/6/6a/Dreadcubus.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/d/d2/Revived_Monster.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/d/d4/X_Juggernaut.png"></td>
+                </tr>
+                <tr>
+                    <td class="white">Titan Charger</td>
+                    <td class="white">Aerial Juggernaut <img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/67/AirTargeting.png"></td>
+                    <td class="white">Dreadcubus</td>
+                    <td class="white">Revived Monster</td>
+                    <td class="white">X Juggernaut</td>
+                </tr>
+                <tr>
+                    <td class="white">16,750<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 2,500<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">16,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 10,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">50,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 50,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">32,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"></td>
+                    <td class="white">27,500<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 18,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                </tr>
+                    <td class="white">85%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png"> 80%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/3/30/Gold_Resistance.png"> 90%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/1/1b/CollisionImmunity.png"></td>
+                    <td class="white">25%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/0/06/Armor.png"></td>
+                    <td class="white">25%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/d/dd/Explosion_Immunity.png">+<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/3/30/Gold_Resistance.png"> 100%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/69/Freeze_immunity.png"> 35%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png"></td>
+                    <td class="white">25%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/7/7e/Fire_Immunity.png">+<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/69/Freeze_immunity.png">+<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cd/MeleeResistance.png">+<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/1/1b/CollisionImmunity.png"></td>
+                    <td class="white">45%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/0/06/Armor.png"> 100%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/7/7e/Fire_Immunity.png">+<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/69/Freeze_immunity.png"> 95%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png"> 85%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/3/30/Gold_Resistance.png"></td>
+                <tr>
+                    <td class="white">Wave 25</td>
+                    <td class="white">Wave 25</td>
+                    <td class="white">Wave 26</td>
+                    <td class="white">Wave 26</td>
+                    <td class="white">Wave 26</td>
+                </tr>
+                <tr>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/b/bc/Eradicator_MKIV.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/c/c7/Nuclear_Tank.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/4/46/Ravage.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/e/ef/Destructor.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/4/46/Cybercubus.png"></td>
+                </tr>
+                <tr>
+                    <td class="white">Eradicator MK IV (BOSS)</td>
+                    <td class="white">Nuclear Tank</td>
+                    <td class="white">Ravage</td>
+                    <td class="white">Destructor (BOSS)</td>
+                    <td class="white">Cybercubus</td>
+                </tr>
+                <tr>
+                    <td class="white">1,000,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 150,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">80,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 35,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">50,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"></td>
+                    <td class="white">675,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 250,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">75,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 120,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                </tr>
+                    <td class="white">50%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/7/7e/Fire_Immunity.png"> 25%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png">+<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/3/30/Gold_Resistance.png"> 30%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/1/1b/CollisionImmunity.png"></td>
+                    <td class="white">75%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png"></td>
+                    <td class="white">25%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/69/Freeze_immunity.png">+<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png">+<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/3/30/Gold_Resistance.png"></td>
+                    <td class="white">15%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/0/06/Armor.png"> 50%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/7/7e/Fire_Immunity.png"> 25%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/d/dd/Explosion_Immunity.png"> 75%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/1/1b/CollisionImmunity.png"></td>
+                    <td class="white">85%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/0/06/Armor.png"> 100%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/69/Freeze_immunity.png"> 40%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png"> 35%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/3/30/Gold_Resistance.png"></td>
+                <tr>
+                    <td class="white">Wave 26</td>
+                    <td class="white">Wave 28</td>
+                    <td class="white">Wave 28</td>
+                    <td class="white">Wave 30</td>
+                    <td class="white">Wave 30</td>
+                </tr>
+                <tr>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/f/f9/VX-Drone.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/7/7e/Bounded.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/9/92/Revived_Monster%2B.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/2/2c/Avatar-R.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/a/a6/Dispenser.png"></td>
+                </tr>
+                <tr>
+                    <td class="white">VX-Drone (Miniboss) <img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/67/AirTargeting.png"></td>
+                    <td class="white">Bounded</td>
+                    <td class="white">Revived Monster+</td>
+                    <td class="white">Avatar-R</td>
+                    <td class="white">Dispenser</td>
+                </tr>
+                <tr>
+                    <td class="white">100,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 50,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">20,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 1,250<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">125,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 50,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">70,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 80,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">32,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 50,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                </tr>
+                <tr>
+                    <td class="white">30%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/1/1b/CollisionImmunity.png"></td>
+                    <td class="white">N/A</td>
+                    <td class="white">85%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/d/dd/Explosion_Immunity.png"> 60%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png"></td>
+                    <td class="white">100%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/69/Freeze_immunity.png"> 30%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png"> 25%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/3/30/Gold_Resistance.png"></td>
+                    <td class="white">N/A</td>
+                </tr>
+                <tr>
+                    <td class="white">Wave 30</td>
+                    <td class="white">Wave 30</td>
+                    <td class="white">Wave 30</td>
+                    <td class="white">Wave 31</td>
+                    <td class="white">Wave 34</td>
+                </tr>
+                <tr>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/8/87/Eradicator_MKIC.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/c/cf/Rocket_Drone.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/1/1c/Healing_Drone.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/6/69/J-X.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/e/eb/Spawn_Deployer.png"></td>
+                </tr>
+                <tr>
+                    <td class="white">Eradicator MK I Combat (BOSS)</td>
+                    <td class="white">Rocket Drone <img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/67/AirTargeting.png"></td>
+                    <td class="white">Healing Drone <img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/67/AirTargeting.png"></td>
+                    <td class="white">J-X <img class="icon" src="https://static.wikia.nocookie.net/tdx/images/7/72/Stealthdetection.png"></td>
+                    <td class="white">Spawn Deployer</td>
+                </tr>
+                <tr>
+                    <td class="white">1,100,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> +10%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/60/Dps.png"></td>
+                    <td class="white">15,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 30,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">8,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 10,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">35,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 30,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">25,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 90,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                </tr>
+                    <td class="white">25%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/69/Freeze_immunity.png"> 30%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png">+<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/3/30/Gold_Resistance.png">+<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/1/1b/CollisionImmunity.png"></td>
+                    <td class="white">25%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/0/06/Armor.png"> 65%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/d/dd/Explosion_Immunity.png"></td>
+                    <td class="white">N/A</td>
+                    <td class="white">90%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/0/06/Armor.png"> 100%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/7/7e/Fire_Immunity.png">+<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/69/Freeze_immunity.png"> 85%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png"> 15%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/3/30/Gold_Resistance.png"></td>
+                    <td class="white">N/A</td>
+                <tr>
+                    <td class="white">Wave 35</td>
+                    <td class="white">Wave 35</td>
+                    <td class="white">Wave 35</td>
+                    <td class="white">Wave 36</td>
+                    <td class="white">Wave 37</td>
+                </tr>
+                <tr>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/6/6c/Spawner.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/4/4b/Hunter.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/9/97/Jager.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/1/1d/MULTIPLIER_3_LEGIT.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/e/e1/Multiplier_X.png"></td>
+                </tr>
+                <tr>
+                    <td class="white">Spawner</td>
+                    <td class="white">Hunter (sees <img class="icon" src="https://static.wikia.nocookie.net/tdx/images/7/72/Stealthdetection.png">)</td>
+                    <td class="white">Jager (Miniboss)</td>
+                    <td class="white">Multiplier 3</td>
+                    <td class="white">Multiplier X</td>
+                </tr>
+                <tr>
+                    <td class="white">10,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 120,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">80,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 120,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">220,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 362,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">25<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"></td>
+                    <td class="white">100,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 350,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                </tr>
+                    <td class="white">60%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/0/06/Armor.png"> 50%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/d/dd/Explosion_Immunity.png"> 80%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png"></td>
+                    <td class="white">50%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/0/06/Armor.png"> 95%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/d/dd/Explosion_Immunity.png"> 85%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png">+<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/1/1b/CollisionImmunity.png"></td>
+                    <td class="white">75%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png"> 60%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/3/30/Gold_Resistance.png"> 30%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/1/1b/CollisionImmunity.png"></td>
+                    <td class="white">100%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/69/Freeze_immunity.png"></td>
+                    <td class="white">100%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/69/Freeze_immunity.png"></td>
+                <tr>
+                    <td class="white">From Spawn Deployer</td>
+                    <td class="white">Wave 37</td>
+                    <td class="white">Wave 37</td>
+                    <td class="white">Wave 38</td>
+                    <td class="white">Wave 38</td>
+                </tr>
+                <tr>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/d/d2/Artemis.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/9/9d/X-2_Trooper.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/2/2b/X-2_Fighter.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/b/b6/Alpha_Predator.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/b/b1/Eradicator_MKII%2B.png"></td>
+                </tr>
+                <tr>
+                    <td class="white">Artemis (Miniboss) <img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/67/AirTargeting.png"></td>
+                    <td class="white">X-2 Trooper (BOSS)</td>
+                    <td class="white">X-2 Fighter (Miniboss)</td>
+                    <td class="white">Alpha Predator (BOSS)</td>
+                    <td class="white">Eradicator MK II+ (BOSS)</td>
+                </tr>
+                <tr>
+                    <td class="white">75,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 10,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">1,250,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 450,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">500,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 175,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">4,100,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 500,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">2,100,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 500,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                </tr>
+                    <td class="white">25%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/d/dd/Explosion_Immunity.png"> 25%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png"> 30%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/1/1b/CollisionImmunity.png"></td>
+                    <td class="white">50%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/0/06/Armor.png">+<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/d/dd/Explosion_Immunity.png">+<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png"></td>
+                    <td class="white">25%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/0/06/Armor.png">+<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/d/dd/Explosion_Immunity.png">+<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png"></td>
+                    <td class="white">100%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/69/Freeze_immunity.png"> 40%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png"> 25%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/3/30/Gold_Resistance.png"> 50%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/1/1b/CollisionImmunity.png"></td>
+                    <td class="white">50%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/7/7e/Fire_Immunity.png"> 30%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/d/dd/Explosion_Immunity.png"> 35%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png"> 15%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/3/30/Gold_Resistance.png"> 30%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/1/1b/CollisionImmunity.png"></td>
+                <tr>
+                    <td class="white">Wave 39</td>
+                    <td class="white">Wave 40</td>
+                    <td class="white">Wave 40</td>
+                    <td class="white">Wave 45</td>
+                    <td class="white">Wave 47</td>
+                </tr>
+                <tr>
+                    <td><img class="enemy" src="https://static.wikia.nocookie.net/tdx/images/4/46/Missile_Drone.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/9/91/Eradicator_MKII.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/5/5c/Emperor1.png"></td>
+                    <td><img class="enemy" src="https://static.wikia.nocookie.net/tdx/images/e/ea/Attack_Drone.png"></td>
+                    <td><img class="enemy" src="https://static.wikia.nocookie.net/tdx/images/3/32/Clone_MK_II.png"></td>
+                </tr>
+                <tr>
+                    <td class="white">Missile Drone <img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/67/AirTargeting.png"></td>
+                    <td class="white">Eradicator MK II (BOSS)</td>
+                    <td class="white">Emperor (BOSS) (Knockback<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/7/7c/StunImmunityV2.png">)</td>
+                    <td class="white">Attack Drone <img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/67/AirTargeting.png"></td>
+                    <td class="white">Clone MK II</td>
+                </tr>
+                    <td class="white">9,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 3,500<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">300,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 600,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">20,000,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 100,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">20,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 40,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">474,441<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 100,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                </tr>
+                    <td class="white">N/A</td>
+                    <td class="white">50%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/7/7e/Fire_Immunity.png"> 30%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/d/dd/Explosion_Immunity.png"> 20%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png">+<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/3/30/Gold_Resistance.png"> 30%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/1/1b/CollisionImmunity.png"></td>
+                    <td class="white">N/A</td>
+                    <td class="white">N/A</td>
+                    <td class="white">50%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png"></td>
+                <tr>
+                    <td class="white">From Eradicator MK II+</td>
+                    <td class="white">Wave 47</td>
+                    <td class="white">Wave 50</td>
+                    <td class="white">From Emperor</td>
+                    <td class="white">From Emperor</td>
+                </tr>
+                <tr>
+                    <td><img class="enemy" src="https://static.wikia.nocookie.net/tdx/images/4/4e/Clone_MK_I.png"></td>
+                    <td><img class="enemy" src="https://static.wikia.nocookie.net/tdx/images/f/f6/Healing_Drone_%28Emperor%29.png"></td>
+                    <td><img src="https://static.wikia.nocookie.net/tdx/images/9/97/E-02.png"></td>
+                    <td><a href="Secret_Wave.html"><img src="https://static.wikia.nocookie.net/tdx/images/f/fa/1PM_CST_Secret_Wave_Tease.png"></a></td>
+                </tr>
+                <tr>
+                    <td class="white">Clone MK I</td>
+                    <td class="white">Healing Drone (Emperor) <img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/67/AirTargeting.png"></td>
+                    <td class="white">E-02</td>
+                    <td class="red"><a href="Secret_Wave.html">Them.</a></td>
+                </tr>
+                <tr>
+                    <td class="white">535,259<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 100,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">40,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 25,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="white">19,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/9/94/Health.png"> 20,000<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/c/cf/Shield.png"></td>
+                    <td class="red"><a href="Secret_Wave.html">Finality</a></td>
+                </tr>
+                    <td class="white">50%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png"></td>
+                    <td class="white">N/A</td>
+                    <td class="white">65%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/0/06/Armor.png"> 90%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/d/dd/Explosion_Immunity.png"> 95%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/6/66/Laser_Immunity.png"> 85%<img class="icon" src="https://static.wikia.nocookie.net/tdx/images/3/30/Gold_Resistance.png"></td>
+                    <td class="red"><a href="Secret_Wave.html">Calamity</a></td>
+                <tr>
+                    <td class="white">From Emperor</td>
+                    <td class="white">From Emperor</td>
+                    <td class="white">Wave 50</td>
+                    <td class="red"><a href="Secret_Wave.html">Wave 51</a></td>
+                </tr>
+            </table>
+        </body>
+    </html>
